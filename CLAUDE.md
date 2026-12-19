@@ -1,0 +1,1 @@
+C:/Users/Surrealizm/AppData/Local/degit/github/VladimirKaz/Astro.js-template/extract-apseLD/AGENTS.md
